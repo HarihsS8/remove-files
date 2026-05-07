@@ -62,6 +62,11 @@ def main():
         sys.exit(1)
 
     file_path = sys.argv[1]
+    
+    print("WARNING: This script will permanently delete the file by overwriting it with random data multiple times.")
+    print("This action cannot be undone. Use with extreme caution!")
+    print()
+    
     success = secure_delete(file_path)
 
     sys.exit(0 if success else 1)
